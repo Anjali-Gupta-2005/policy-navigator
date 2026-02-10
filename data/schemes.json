@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Student Scholarship Scheme",
+    "age_max": 25,
+    "income_max": 300000,
+    "category": "student",
+    "benefit": "₹50,000 per year"
+  },
+  {
+    "name": "Unemployment Assistance Scheme",
+    "age_max": 35,
+    "income_max": 200000,
+    "category": "unemployed",
+    "benefit": "₹3,000 per month"
+  }
+]
